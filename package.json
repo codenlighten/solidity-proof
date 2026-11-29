@@ -40,6 +40,15 @@
     },
     "number-to-bn": {
       "bn.js": "^4.12.3"
+    },
+    "@openzeppelin/upgrades-core": {
+      "minimatch": "^11.0.1"
+    },
+    "glob@^10": {
+      "minimatch": "^11.0.1"
+    },
+    "mocha@^11": {
+      "minimatch": "^11.0.1"
     }
   }
 }
